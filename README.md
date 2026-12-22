@@ -27,3 +27,7 @@ em sua pasta com `index.html`, `style.css`, `script.js` e as imagens:
 ## Conquista recente
 
 93/100 em Algoritmos e Programação Estruturada (UNOPAR).
+
+---
+
+© 2026 Jonathan Fragoso — Todos os direitos reservados.
